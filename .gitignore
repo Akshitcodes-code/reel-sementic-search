@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project specific
+data/videos/*
+data/thumbnails/*
+backend/index_store/*
+!data/videos/.gitkeep
+!data/thumbnails/.gitkeep
+!backend/index_store/.gitkeep
+
+# Model caches and downloads
+.cache/
+models/
+*.pt
+*.pth
+*.onnx
+*.bin
+
+# Environment variables
+.env
+.env.local
+
+# NLTK data
+nltk_data/
+
+# HuggingFace cache
+.cache/
+huggingface/
+
+# Logs
+*.log
+
+# Test outputs
+test_output_*.json
+thumbnail.jpg
+video.mp4
+
+# OS
+Thumbs.db
+Desktop.ini
